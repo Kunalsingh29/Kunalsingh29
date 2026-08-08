@@ -1,4 +1,11 @@
 
+
+## About me:
+Name: Kunal S Singh
+# Qualifications: 
+Undergraduate: Bachelors in Technology in ECE: NIT Rourkela
+Masters: Masters of Science in Computer Science: Texas A&M Unniversity
+
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/kunal-s-singh) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:kunalubar@gmail.com) 
 
